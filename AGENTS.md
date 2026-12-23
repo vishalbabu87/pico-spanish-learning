@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Pico architecture
+- Keep prototype state in a shared in-memory React provider; no persistence or external integrations because this is an explicitly frontend-only demo.
+- Use distinct TanStack content routes and feature modules under src/features/pico, with shared shell and tokens; this keeps the screen structure portable to Kotlin/Compose.

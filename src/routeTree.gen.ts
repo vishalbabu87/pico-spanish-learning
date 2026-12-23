@@ -10,33 +10,193 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BookRouteImport } from './routes/book'
+import { Route as BooksRouteImport } from './routes/books'
+import { Route as ConversationRouteImport } from './routes/conversation'
+import { Route as DescribeRouteImport } from './routes/describe'
+import { Route as LessonRouteImport } from './routes/lesson'
+import { Route as OnboardingRouteImport } from './routes/onboarding'
+import { Route as PassagePracticeRouteImport } from './routes/passage-practice'
+import { Route as PassagesRouteImport } from './routes/passages'
+import { Route as ReaderRouteImport } from './routes/reader'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as TalkRouteImport } from './routes/talk'
+import { Route as WelcomeRouteImport } from './routes/welcome'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BookRoute = BookRouteImport.update({
+  id: '/book',
+  path: '/book',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BooksRoute = BooksRouteImport.update({
+  id: '/books',
+  path: '/books',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConversationRoute = ConversationRouteImport.update({
+  id: '/conversation',
+  path: '/conversation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DescribeRoute = DescribeRouteImport.update({
+  id: '/describe',
+  path: '/describe',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LessonRoute = LessonRouteImport.update({
+  id: '/lesson',
+  path: '/lesson',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OnboardingRoute = OnboardingRouteImport.update({
+  id: '/onboarding',
+  path: '/onboarding',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PassagePracticeRoute = PassagePracticeRouteImport.update({
+  id: '/passage-practice',
+  path: '/passage-practice',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PassagesRoute = PassagesRouteImport.update({
+  id: '/passages',
+  path: '/passages',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReaderRoute = ReaderRouteImport.update({
+  id: '/reader',
+  path: '/reader',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TalkRoute = TalkRouteImport.update({
+  id: '/talk',
+  path: '/talk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WelcomeRoute = WelcomeRouteImport.update({
+  id: '/welcome',
+  path: '/welcome',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/book': typeof BookRoute
+  '/books': typeof BooksRoute
+  '/conversation': typeof ConversationRoute
+  '/describe': typeof DescribeRoute
+  '/lesson': typeof LessonRoute
+  '/onboarding': typeof OnboardingRoute
+  '/passage-practice': typeof PassagePracticeRoute
+  '/passages': typeof PassagesRoute
+  '/reader': typeof ReaderRoute
+  '/settings': typeof SettingsRoute
+  '/talk': typeof TalkRoute
+  '/welcome': typeof WelcomeRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/book': typeof BookRoute
+  '/books': typeof BooksRoute
+  '/conversation': typeof ConversationRoute
+  '/describe': typeof DescribeRoute
+  '/lesson': typeof LessonRoute
+  '/onboarding': typeof OnboardingRoute
+  '/passage-practice': typeof PassagePracticeRoute
+  '/passages': typeof PassagesRoute
+  '/reader': typeof ReaderRoute
+  '/settings': typeof SettingsRoute
+  '/talk': typeof TalkRoute
+  '/welcome': typeof WelcomeRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/book': typeof BookRoute
+  '/books': typeof BooksRoute
+  '/conversation': typeof ConversationRoute
+  '/describe': typeof DescribeRoute
+  '/lesson': typeof LessonRoute
+  '/onboarding': typeof OnboardingRoute
+  '/passage-practice': typeof PassagePracticeRoute
+  '/passages': typeof PassagesRoute
+  '/reader': typeof ReaderRoute
+  '/settings': typeof SettingsRoute
+  '/talk': typeof TalkRoute
+  '/welcome': typeof WelcomeRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/book'
+    | '/books'
+    | '/conversation'
+    | '/describe'
+    | '/lesson'
+    | '/onboarding'
+    | '/passage-practice'
+    | '/passages'
+    | '/reader'
+    | '/settings'
+    | '/talk'
+    | '/welcome'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/book'
+    | '/books'
+    | '/conversation'
+    | '/describe'
+    | '/lesson'
+    | '/onboarding'
+    | '/passage-practice'
+    | '/passages'
+    | '/reader'
+    | '/settings'
+    | '/talk'
+    | '/welcome'
+  id:
+    | '__root__'
+    | '/'
+    | '/book'
+    | '/books'
+    | '/conversation'
+    | '/describe'
+    | '/lesson'
+    | '/onboarding'
+    | '/passage-practice'
+    | '/passages'
+    | '/reader'
+    | '/settings'
+    | '/talk'
+    | '/welcome'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BookRoute: typeof BookRoute
+  BooksRoute: typeof BooksRoute
+  ConversationRoute: typeof ConversationRoute
+  DescribeRoute: typeof DescribeRoute
+  LessonRoute: typeof LessonRoute
+  OnboardingRoute: typeof OnboardingRoute
+  PassagePracticeRoute: typeof PassagePracticeRoute
+  PassagesRoute: typeof PassagesRoute
+  ReaderRoute: typeof ReaderRoute
+  SettingsRoute: typeof SettingsRoute
+  TalkRoute: typeof TalkRoute
+  WelcomeRoute: typeof WelcomeRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +208,107 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/book': {
+      id: '/book'
+      path: '/book'
+      fullPath: '/book'
+      preLoaderRoute: typeof BookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/books': {
+      id: '/books'
+      path: '/books'
+      fullPath: '/books'
+      preLoaderRoute: typeof BooksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/conversation': {
+      id: '/conversation'
+      path: '/conversation'
+      fullPath: '/conversation'
+      preLoaderRoute: typeof ConversationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/describe': {
+      id: '/describe'
+      path: '/describe'
+      fullPath: '/describe'
+      preLoaderRoute: typeof DescribeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lesson': {
+      id: '/lesson'
+      path: '/lesson'
+      fullPath: '/lesson'
+      preLoaderRoute: typeof LessonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/onboarding': {
+      id: '/onboarding'
+      path: '/onboarding'
+      fullPath: '/onboarding'
+      preLoaderRoute: typeof OnboardingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/passage-practice': {
+      id: '/passage-practice'
+      path: '/passage-practice'
+      fullPath: '/passage-practice'
+      preLoaderRoute: typeof PassagePracticeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/passages': {
+      id: '/passages'
+      path: '/passages'
+      fullPath: '/passages'
+      preLoaderRoute: typeof PassagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reader': {
+      id: '/reader'
+      path: '/reader'
+      fullPath: '/reader'
+      preLoaderRoute: typeof ReaderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/talk': {
+      id: '/talk'
+      path: '/talk'
+      fullPath: '/talk'
+      preLoaderRoute: typeof TalkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/welcome': {
+      id: '/welcome'
+      path: '/welcome'
+      fullPath: '/welcome'
+      preLoaderRoute: typeof WelcomeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BookRoute: BookRoute,
+  BooksRoute: BooksRoute,
+  ConversationRoute: ConversationRoute,
+  DescribeRoute: DescribeRoute,
+  LessonRoute: LessonRoute,
+  OnboardingRoute: OnboardingRoute,
+  PassagePracticeRoute: PassagePracticeRoute,
+  PassagesRoute: PassagesRoute,
+  ReaderRoute: ReaderRoute,
+  SettingsRoute: SettingsRoute,
+  TalkRoute: TalkRoute,
+  WelcomeRoute: WelcomeRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
